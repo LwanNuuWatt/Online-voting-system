@@ -1,0 +1,139 @@
+{
+  "Navigation": {
+    "home": "ပင်မစာမျက်နှာ",
+    "vote": "မဲပေးရန်",
+    "results": "ရလဒ်များ",
+    "login": "အကောင့်ဝင်ရန်"
+  },
+  "Home": {
+    "title": "ခေတ်သစ် မဲပေးခြင်း အတွေ့အကြုံ",
+    "subtitle": "သင့်ပွဲများအတွက် လုံခြုံ၊ ပွင့်လင်းမြင်သာမှုရှိပြီး လှပသော မဲပေးပလက်ဖောင်း။",
+    "cta": "ပွဲဖန်တီးရန်"
+  },
+  "Common": {
+    "loading": "ခဏစောင့်ပါ...",
+    "error": "အမှားတစ်ခု ဖြစ်ပေါ်သွားပါသည်",
+    "success": "အောင်မြင်ပါသည်",
+    "save": "သိမ်းဆည်းမည်",
+    "cancel": "ပယ်ဖျက်မည်",
+    "confirm": "အတည်ပြုမည်"
+  },
+  "landing": {
+    "hero": {
+      "badge": "The New Standard in Voting",
+      "subtitle": "Host flawless elections, polls, and competitions with military-grade security and a beautiful user experience.",
+      "createEvent": "Create Event",
+      "seeDemo": "See Demo"
+    },
+    "features": {
+      "secure": {
+        "title": "Secure One-Time Codes",
+        "desc": "Generate unique, single-use codes to ensure one person, one vote. Zero fraud."
+      },
+      "realtime": {
+        "title": "Real-time Results",
+        "desc": "Watch the leaderboard update instantly as votes come in. No more waiting."
+      },
+      "ai": {
+        "title": "AI-Powered Assistant",
+        "desc": "Generate event descriptions, candidate bios, and promotional copy with AI."
+      },
+      "noapp": {
+        "title": "No App Download",
+        "desc": "Voters simply scan a QR code or click a link to vote instantly from any browser."
+      },
+      "bilingual": {
+        "title": "Bilingual Support",
+        "desc": "Seamlessly switch between English and Myanmar languages for maximum reach."
+      },
+      "custom": {
+        "title": "Customizable Events",
+        "desc": "Match your brand with custom colors, logos, and layouts for a premium feel."
+      },
+      "title": "Everything you need for",
+      "highlight": "perfect elections",
+      "subtitle": "Powerful tools wrapped in an intuitive interface. We handle the complexity so you can focus on your event."
+    },
+    "nav": {
+      "features": "Features",
+      "howItWorks": "How it Works",
+      "useCases": "Use Cases",
+      "getStarted": "Get Started"
+    },
+    "howItWorks": {
+      "step1": {
+        "title": "Create Event",
+        "desc": "Set up your election with a few clicks. Define rules and customization."
+      },
+      "step2": {
+        "title": "Add Candidates",
+        "desc": "Upload candidate profiles, photos, and use AI to craft their bios."
+      },
+      "step3": {
+        "title": "Share Access",
+        "desc": "Distribute one-time voting codes or QR codes to your audience."
+      },
+      "step4": {
+        "title": "Get Results",
+        "desc": "Watch live results and download comprehensive reports instantly."
+      },
+      "title": "Simple from start to",
+      "highlight": "finish",
+      "subtitle": "Launch your voting event in minutes, not hours."
+    },
+    "useCases": {
+      "school": {
+        "title": "School Events",
+        "tag1": "Fresher Welcome",
+        "tag2": "Student Council",
+        "tag3": "Prom King/Queen"
+      },
+      "corporate": {
+        "title": "Corporate",
+        "tag1": "Employee of the Month",
+        "tag2": "Team Building",
+        "tag3": "Board Elections"
+      },
+      "competitions": {
+        "title": "Competitions",
+        "tag1": "Talent Shows",
+        "tag2": "Singing Contests",
+        "tag3": "Art Exhibitions"
+      },
+      "communities": {
+        "title": "Communities",
+        "tag1": "Local Polls",
+        "tag2": "Club Decisions",
+        "tag3": "Feedback Surveys"
+      },
+      "title": "Built for",
+      "highlight": "every occasion",
+      "subtitle": "Versatile enough to handle everything from intimate team decisions to massive campus-wide elections."
+    },
+    "cta": {
+      "title": "Ready to transform your",
+      "highlight": "voting experience?",
+      "subtitle": "Join thousands of organizers who trust VotePulse for their events. Create your first election for free in less than 5 minutes.",
+      "button": "Get Started Free",
+      "footerText": "No credit card required • Cancel anytime • Free tier available"
+    },
+    "footer": {
+      "desc": "Secure, smart, and beautiful voting platform for events of all sizes.",
+      "product": "Product",
+      "pricing": "Pricing",
+      "resources": "Resources",
+      "helpCenter": "Help Center",
+      "apiDoc": "API Documentation",
+      "blog": "Blog",
+      "security": "Security",
+      "legal": "Legal",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "cookie": "Cookie Policy",
+      "contact": "Contact Us",
+      "copyright": "© 2026 VotePulse. All rights reserved.",
+      "builtWith": "Built with",
+      "inMyanmar": "in Myanmar"
+    }
+  }
+}
